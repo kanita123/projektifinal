@@ -1,0 +1,4 @@
+{
+  "mongoURI": "mongodb+srv://nnoralimani:ahuRM43wVzH3pynh@roidatabase.e1vaxvl.mongodb.net/",
+  "jwtSecret": "mysecrettoken"
+}
